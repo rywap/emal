@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="ru" data-demo="static">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ЭМАЛЬ — стоматологическая клиника</title>
+  <meta name="description" content="ЭМАЛЬ — стоматологическая клиника. Диагностика, лечение, гигиена, имплантация, протезирование и ортодонтия.">
+  <meta name="theme-color" content="#010101">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preload" href="fonts/manrope-800.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="fonts/manrope-500.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<!-- Иконки Lucide (ISC) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+  <symbol id="i-move-up-right" viewBox="0 0 24 24"><path d="M13 5H19V11"/><path d="M19 5L5 19"/></symbol>
+  <symbol id="i-arrow-down-right" viewBox="0 0 24 24"><path d="m7 7 10 10"/><path d="M17 7v10H7"/></symbol>
+  <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
+  <symbol id="i-chevron-up" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></symbol>
+  <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-file-badge" viewBox="0 0 24 24"><path d="M12 22h6a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v3"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M5 17a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/><path d="M7 16.5 8 22l-3-1-3 1 1-5.5"/></symbol>
+</svg>
+
+<a class="skip" href="#services">Перейти к услугам</a>
+
+<header class="header">
+  <a class="logo" href="#top" aria-label="Эмаль — на главную">эмаль<sup>+</sup></a>
+  <nav class="nav" aria-label="Основная навигация">
+    <a href="#services">Услуги</a><a href="#about">О нас</a><a href="#doctors">Врачи</a><a href="#location">Контакты</a>
+  </nav>
+  <a class="cta-link" href="#appointment">Записаться <svg class="i"><use href="#i-move-up-right"/></svg></a>
+</header>
+
+<main>
+  <!-- 01 HERO -->
+  <section id="top" class="hero" aria-label="Эмаль">
+    <div class="hero-stage">
+      <svg class="hero-backdrop" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <linearGradient id="hb-ribbon" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+            <stop offset=".35" stop-color="#cfe6ff" stop-opacity=".13"/>
+            <stop offset=".7" stop-color="#ffffff" stop-opacity=".09"/>
+            <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+          </linearGradient>
+          <linearGradient id="hb-edge" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#fff" stop-opacity=".05"/>
+            <stop offset=".5" stop-color="#e6f2ff" stop-opacity=".32"/>
+            <stop offset="1" stop-color="#fff" stop-opacity=".06"/>
+          </linearGradient>
+          <linearGradient id="hb-fade" x1="0" y1="0" x2="0" y2="1">
+            <stop offset=".05" stop-color="#fff" stop-opacity="0"/>
+            <stop offset=".24" stop-color="#fff" stop-opacity="1"/>
+            <stop offset=".78" stop-color="#fff" stop-opacity="1"/>
+            <stop offset=".98" stop-color="#fff" stop-opacity="0"/>
+          </linearGradient>
+          <mask id="hb-mask"><rect width="1440" height="900" fill="url(#hb-fade)"/></mask>
+        </defs>
+        <g mask="url(#hb-mask)" fill="none">
+          <path d="M-120 470C180 140 520 60 820 170S1220 420 1560 300" stroke="url(#hb-ribbon)" stroke-width="150"/>
+          <path d="M-120 400C180 70 520 -10 820 100S1220 350 1560 230" stroke="url(#hb-edge)" stroke-width="1.5"/>
+          <path d="M-120 700C200 360 600 380 900 560S1300 760 1560 690" stroke="url(#hb-edge)" stroke-width="1.5"/>
+          <path d="M140 980C520 760 860 360 1560 170" stroke="url(#hb-ribbon)" stroke-width="130"/>
+          <path d="M60 940C460 700 800 300 1560 110" stroke="url(#hb-edge)" stroke-width="1.5"/>
+        </g>
+      </svg>
+
+      <div class="inst inst-spatula" aria-hidden="true"><div class="inst-move" data-i="0"><div class="inst-float" style="animation-delay:-2s"><img src="images/instruments/spatula.webp" alt="" fetchpriority="high"></div></div></div>
+      <div class="inst inst-tweezers" aria-hidden="true"><div class="inst-move" data-i="1"><div class="inst-float b"><img src="images/instruments/tweezers.webp" alt="" fetchpriority="high"></div></div></div>
+      <div class="inst inst-clamp" aria-hidden="true"><div class="inst-move" data-i="3"><div class="inst-float b" style="animation-delay:-3s"><img src="images/instruments/clamp.webp" alt="" fetchpriority="high"></div></div></div>
+      <div class="inst inst-tray" aria-hidden="true"><div class="inst-move" data-i="4"><div class="inst-float" style="animation-delay:-4s"><img src="images/instruments/impression-tray.webp" alt="" fetchpriority="high"></div></div></div>
+
+      <div class="hero-title" id="hero-title"><h1>ЭМАЛЬ</h1></div>
+
+      <div class="inst inst-braces near" aria-hidden="true"><div class="inst-move" data-i="2"><div class="inst-float" style="animation-direction:reverse"><img src="images/instruments/braces.webp" alt="" fetchpriority="high"></div></div></div>
+
+      <div class="slogan" id="slogan">
+        <p class="big">Здоровье начинается<br>с <span class="ul">улыбки</span></p>
+        <div class="slogan-row">
+          <p>Забота о зубах.<br>Внимание к человеку.</p>
+          <a class="round-btn" href="#services" aria-label="К услугам"><svg class="i"><use href="#i-arrow-down-right"/></svg></a>
+        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <a class="scroll-cue" href="#services">
+          <span class="capsule"><svg class="i"><use href="#i-arrow-down"/></svg></span>
+          <span id="cue-text">Листайте. Улыбайтесь.</span>
+        </a>
+        <p class="hero-note">Ваши зубы —<br>в центре внимания</p>
+      </div>
+      <div class="progress-line" id="progress-line"></div>
+    </div>
+  </section>
+
+  <!-- 02 УСЛУГИ -->
+  <section id="services" class="catalog" aria-labelledby="services-title">
+    <div class="sec-head"><span class="lbl"><svg class="i"><use href="#i-plus"/></svg>Забота в деталях</span><span>02 / Услуги</span></div>
+    <div class="cat-intro">
+      <h2 class="cat-title" id="services-title">Всё для вашей<br><span class="g">улыбки</span><span class="dot">.</span></h2>
+      <p class="cat-lead">От первого знакомства<br>до новой привычки улыбаться.<br><span class="muted">Выберите то, что нужно вам.</span></p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Направления" id="tabs"></div>
+    <div class="panel" role="tabpanel" id="panel">
+      <div class="wheel" id="wheel" role="region" aria-label="Выбор услуги" tabindex="0">
+        <div class="wheel-circle" aria-hidden="true"><div class="wheel-dial" id="dial"></div><div class="wheel-ring"></div></div>
+        <span class="wheel-dot" aria-hidden="true"></span>
+        <div class="wheel-list" role="listbox" id="wheel-list" aria-label="Услуги"></div>
+        <div class="wheel-ctrl">
+          <button class="circ" id="w-prev" type="button" aria-label="Предыдущая услуга"><svg class="i"><use href="#i-chevron-up"/></svg></button>
+          <span class="wheel-count" id="w-count">01 <span class="muted">/ 02</span></span>
+          <button class="circ" id="w-next" type="button" aria-label="Следующая услуга"><svg class="i"><use href="#i-chevron-down"/></svg></button>
+        </div>
+        <p class="wheel-hint" id="w-hint">Прокрутите, чтобы выбрать услугу</p>
+      </div>
+      <div class="detail" id="detail" aria-live="polite" aria-atomic="true"></div>
+    </div>
+    <div class="cat-foot">
+      <p>Красота улыбки начинается со здоровья</p>
+      <p class="r">Цены демонстрационные. Окончательная стоимость определяется после осмотра.<span id="offline-note" hidden> Показана сохранённая версия каталога.</span></p>
+    </div>
+  </section>
+
+  <!-- 03 О НАС -->
+  <section id="about" class="sec about" aria-labelledby="about-title">
+    <div class="sec-head"><span class="lbl"><svg class="i"><use href="#i-plus"/></svg>О нас</span><span>03 / Эмаль</span></div>
+    <div class="about-grid">
+      <div>
+        <h2 class="about-title" id="about-title">Здесь вас<br><span class="b">услышат.</span></h2>
+        <p class="about-sub">Стоматология начинается<br>с доверия, а не с кресла.</p>
+        <a class="text-link" href="#doctors">Познакомиться с командой <svg class="i"><use href="#i-arrow-down-right"/></svg></a>
+      </div>
+      <div>
+        <p class="about-lead">«ЭМАЛЬ» — место, где можно спокойно задать вопросы, разобраться в лечении и выбрать свой следующий шаг.</p>
+        <p class="about-p">Для нас важно относиться к человеку так же внимательно, как к каждому зубу. Без сложных слов там, где можно объяснить просто. С понятным планом, уважением к вашему времени и заботой о том, как вы себя чувствуете.</p>
+        <ol class="principles">
+          <li><span class="n">01</span><div><h3>Сначала слушаем</h3><p>Ваши ощущения и пожелания — отправная точка для разговора о лечении.</p></div></li>
+          <li><span class="n">02</span><div><h3>Объясняем по делу</h3><p>Обсуждаем варианты, последовательность и стоимость до начала работы.</p></div></li>
+          <li><span class="n">03</span><div><h3>Думаем о будущем</h3><p>Уделяем внимание сохранению зубов и привычкам, которые помогают им оставаться здоровыми.</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 ДОКУМЕНТЫ -->
+  <section id="certificates" class="sec certs" aria-labelledby="certs-title">
+    <div class="sec-head"><span class="lbl"><svg class="i"><use href="#i-plus"/></svg>Грамоты и документы</span><span>04 / Эмаль</span></div>
+    <div class="intro">
+      <h2 class="h2" id="certs-title">За заботой —<br><span class="g">знания</span></h2>
+      <p class="aside-note">Здесь появятся документы об образовании специалистов и грамоты клиники.</p>
+    </div>
+    <div class="docs" id="docs"></div>
+  </section>
+
+  <!-- 05 ВРАЧИ -->
+  <section id="doctors" class="sec" aria-labelledby="doctors-title">
+    <div class="sec-head"><span class="lbl"><svg class="i"><use href="#i-plus"/></svg>Наши врачи</span><span>05 / Эмаль</span></div>
+    <div class="intro">
+      <h2 class="h2" id="doctors-title">Внимательные люди.<br><span class="g">Точная работа.</span></h2>
+      <p class="aside-note">Знакомство с врачом — первый шаг<br>к спокойному лечению.</p>
+    </div>
+    <div id="doctors-body"><p class="state" role="status">Знакомимся с командой…</p></div>
+  </section>
+
+  <!-- 06 АДРЕС -->
+  <section id="location" class="sec location" aria-labelledby="loc-title">
+    <div class="sec-head"><span class="lbl"><svg class="i"><use href="#i-plus"/></svg>Где нас найти</span><span>06 / Эмаль</span></div>
+    <div class="loc-grid">
+      <div>
+        <h2 class="h2" id="loc-title">Улыбка<br><span class="g">ближе.</span></h2>
+        <p class="addr">Москва,<br>ул. Усачёва, 18, стр. 2</p>
+        <div class="hours">
+          <div><span class="muted">Понедельник — суббота</span><span>09:00 — 21:00</span></div>
+          <div><span class="muted">Воскресенье</span><span>10:00 — 18:00</span></div>
+        </div>
+        <a class="text-link" id="ymaps" target="_blank" rel="noopener noreferrer" href="#">Открыть в Яндекс Картах <svg class="i"><use href="#i-arrow-up-right"/></svg></a>
+        <p class="loc-note">Адрес и расписание вымышлены для демонстрации. Схема не предназначена для навигации.</p>
+      </div>
+      <div class="map" role="img" aria-label="Схема района: ул. Усачёва и ул. Трубецкая, рядом сквер">
+        <svg viewBox="0 0 700 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="700" height="520" fill="#e4e6e7"/>
+          <g fill="#d5d8da">
+            <path d="M70 48 236 18 268 82 108 112Z"/>
+            <path d="M412 46 532 20 552 86 430 112Z"/>
+            <path d="M600 170 700 120 700 250 650 260Z"/>
+            <path d="M70 230 170 186 214 248 116 286Z"/>
+            <path d="M440 330 540 290 590 360 492 402Z"/>
+            <path d="M560 420 700 380 700 470 600 500Z"/>
+          </g>
+          <path d="M0 438 238 402 296 470 258 540H0Z" fill="#d3dad7"/>
+          <g fill="none" stroke="#f2f2f2" stroke-linecap="butt">
+            <path d="M-20 336 720 104" stroke-width="30"/>
+            <path d="M-20 152 700 46" stroke-width="22"/>
+            <path d="M-20 470 720 270" stroke-width="22"/>
+            <path d="M262 -20 532 540" stroke-width="26"/>
+            <path d="M600 -20 250 540" stroke-width="30"/>
+            <path d="M300 60 720 300" stroke-width="22"/>
+          </g>
+          <g fill="none" stroke="#c4c7c9" stroke-width="1">
+            <path d="M-20 321 720 89"/>
+            <path d="M262 -5 532 555"/>
+            <path d="M587 -20 237 540"/>
+            <path d="M300 75 720 315"/>
+          </g>
+          <text x="20" y="32" font-size="11" fill="#626262" font-family="Manrope, Arial, sans-serif">Москва / схема района</text>
+          <text x="0" y="0" font-size="12" fill="#7a7a7a" font-family="Manrope, Arial, sans-serif" transform="translate(470 152) rotate(29.7)">ул. Трубецкая</text>
+          <text x="0" y="0" font-size="12" fill="#7a7a7a" font-family="Manrope, Arial, sans-serif" transform="translate(372 368) rotate(-58)">ул. Усачёва</text>
+          <text x="70" y="490" font-size="12" fill="#7a7a7a" font-family="Manrope, Arial, sans-serif">Сквер</text>
+          <path d="M186 124 312 270 384 218" fill="none" stroke="#2d9ffd" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/>
+          <circle cx="186" cy="124" r="5" fill="#010101"/>
+          <text x="590" y="494" font-size="11" fill="#626262" font-family="Manrope, Arial, sans-serif" text-anchor="end">Схема-заглушка</text>
+          <path d="M604 486l8-8M605 478h7v7" fill="none" stroke="#626262" stroke-width="1.2" stroke-linecap="round"/>
+        </svg>
+        <div class="pin" aria-hidden="true"><span class="pin-c">э</span><span class="pin-tag">Вы рядом с улыбкой</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 ЗАПИСЬ -->
+  <section id="appointment" class="appointment" aria-labelledby="ap-title">
+    <div class="ap-left">
+      <div class="sec-head"><span class="lbl"><svg class="i"><use href="#i-plus"/></svg>Запись на приём</span><span>07 / Эмаль</span></div>
+      <h2 class="ap-title" id="ap-title">Первый шаг —<br><span class="g">познакомиться.</span></h2>
+      <p class="ap-p">Оставьте имя и телефон. Мы обсудим, что вас беспокоит, поможем сориентироваться и подберём удобное время для визита.</p>
+      <p class="ap-calm">Спокойно. Понятно. С вниманием к вам.</p>
+      <p class="ap-demo">Демонстрационная запись: заявка сохраняется на сайте, реальный приём не бронируется.</p>
+    </div>
+    <div class="ap-right"><div class="form-wrap" id="form-wrap"></div></div>
+  </section>
+
+  <!-- 08 FAQ -->
+  <section id="faq" class="sec faq" aria-labelledby="faq-title">
+    <div class="sec-head"><span class="lbl"><svg class="i"><use href="#i-plus"/></svg>Частые вопросы</span><span>08 / Эмаль</span></div>
+    <div class="faq-grid">
+      <div>
+        <h2 class="h2" id="faq-title">Можно<br><span class="g">спросить.</span></h2>
+        <p class="faq-sub">Отвечаем на то, что важно знать<br>до первого визита.</p>
+        <a class="text-link" href="#appointment">Обсудить свой вопрос</a>
+      </div>
+      <div class="faq-list" id="faq-list"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="foot-top">
+    <a class="logo" href="#top" aria-label="Эмаль — на главную">эмаль<sup>+</sup></a>
+    <nav class="foot-links" aria-label="Разделы">
+      <a href="#services">Услуги</a><a href="#about">О нас</a><a href="#certificates">Грамоты</a><a href="#doctors">Врачи</a><a href="#location">Контакты</a><a href="#appointment">Запись</a><a href="#faq">Вопросы</a>
+    </nav>
+    <a class="to-top" href="#top">Наверх <svg class="i"><use href="#i-arrow-up"/></svg></a>
+  </div>
+  <div class="foot-bot">
+    <p>Эмаль / Здоровье начинается с улыбки</p>
+    <p class="r">Демонстрационный сайт. Сведения о врачах, адресе и стоимости вымышлены. Изображения документов и портретов — заглушки.</p>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
